@@ -1,0 +1,36 @@
+# 忽略MacOS系統文件
+.DS_Store
+.Trash/
+
+# 忽略隱藏配置文件和目錄
+*.log
+.cache/
+.config/
+.hammerspoon/
+.ipython/
+.lesshst
+.mono/
+.oracle_jre_usage/
+.putty/
+.ssh/
+.swiftpm/
+.thumbnails/
+.venv/
+.vscode/
+.wdm/
+.zprofile
+.zsh_history
+.zsh_sessions/
+
+# 忽略用戶目錄
+Applications/
+Desktop/
+Documents/
+Downloads/
+Library/
+Movies/
+Music/
+Pictures/
+Public/
+Virtual Machines.localized/
+playminicraft/
